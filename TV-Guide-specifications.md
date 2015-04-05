@@ -2,7 +2,7 @@ To fetch the TV guide, TV-Maxe connects to a remote server specified in the list
 
 ![Channel list editor](http://i.imgur.com/DY3Djvy.png)
 
-If you want to specify a TV guide provider it have to be located on a HTTP server, accesible from public and it must return data as a JSON with the following format:
+If you want to use your own TV guide provider it has to be located on a HTTP server, accesible from public and it must return data as a JSON with the following format:
 
 `[`
 
